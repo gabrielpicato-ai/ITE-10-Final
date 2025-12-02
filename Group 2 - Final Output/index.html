@@ -1,0 +1,554 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Barangay BJ1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <link rel="shortcut icon" href="/icons/favicon.png" type="image/png">
+</head>
+<body>
+
+  <input type="checkbox" id="event-toggle" class="modal-toggle-checkbox">
+  <input type="checkbox" id="announcement-toggle" style="display: none;">
+  <input type="checkbox" id="mobile-menu-toggle" style="display: none;">
+
+  <header class="header flex-between">
+    <div class="flex-center gap-small">
+      <div class="icon-circle" style="background: rgba(255,255,255,0.2); color: white;">
+        <img src="/icons/brgy.svg" alt="Barangay Official Seal" style="height: 64px;">
+      </div>
+      <a href="index.html" class="brand">
+        <span>Barangay BJ1</span>
+        <span class="brand-subtitle">Information System</span>
+      </a>
+    </div>
+
+    <nav class="desktop-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link active">Dashboard</a></li>
+        <li><a href="citizen-panel.html" class="nav-link">Citizen Panel</a></li>
+        <li><a href="statistics.html" class="nav-link">Statistics</a></li>
+        <li><a href="institutions.html" class="nav-link">Institutions</a></li>
+        <li><a href="transactions.html" class="nav-link">Transactions</a></li>
+        <li><a href="emergency.html" class="nav-link">Emergency</a></li>
+      </ul>
+    </nav>
+
+    <div class="flex-center gap-small">
+      <button class="icon-circle" style="background: transparent; color: white; border: none; cursor: pointer;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <label for="mobile-menu-toggle" class="mobile-menu-toggle-btn" style="color: white;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </label>
+    </div>
+
+    <div class="mobile-menu-content">
+      <a href="index.html" class="mobile-link active">Dashboard</a>
+      <a href="citizen-panel.html" class="mobile-link">Citizen Panel</a>
+      <a href="statistics.html" class="mobile-link">Statistics</a>
+      <a href="institutions.html" class="mobile-link">Institutions</a>
+      <a href="transactions.html" class="mobile-link">Transactions</a>
+      <a href="emergency.html" class="mobile-link">Emergency</a>
+    </div>
+  </header>
+
+  <main class="container">
+      
+    <div class="grid-4" style="margin-bottom: 30px;">
+      <a href="citizen-panel.html" class="card action-card">
+        <svg class="action-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg>
+        <span class="action-text">Register Citizen</span>
+      </a>
+      <a href="transactions.html" class="card action-card">
+        <svg class="action-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><line x1="10" x2="8" y1="9" y2="9"/></svg>
+        <span class="action-text">New Document</span>
+      </a>
+      <a href="emergency.html" class="card action-card">
+        <svg class="action-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        <span class="action-text">Emergency</span>
+      </a>
+      <a href="#" class="card action-card">
+        <svg class="action-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+        <span class="action-text">Schedule Event</span>
+      </a>
+    </div>
+
+    <div class="grid-4" style="margin-bottom: 30px;">
+      <div class="card">
+        <div class="flex-between">
+          <div>
+            <p class="stat-label">Total Population</p>
+            <h2 class="stat-value">2,568</h2>
+          </div>
+          <div class="icon-circle">
+            <svg style="color: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+        </div>
+        <p class="stat-change text-green">+2.5% from last year</p>
+      </div>
+
+      <div class="card">
+        <div class="flex-between">
+          <div>
+            <p class="stat-label">Households</p>
+            <h2 class="stat-value">687</h2>
+          </div>
+          <div class="icon-circle">
+            <svg style="color: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+        </div>
+        <p class="stat-change text-green">+4 new this month</p>
+      </div>
+
+      <div class="card">
+        <div class="flex-between">
+          <div>
+            <p class="stat-label">Pending Requests</p>
+            <h2 class="stat-value">23</h2>
+          </div>
+          <div class="icon-circle">
+            <svg style="color: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><line x1="10" x2="8" y1="9" y2="9"/></svg>
+          </div>
+        </div>
+        <p class="stat-change text-red">3 overdue</p>
+      </div>
+
+      <div class="card">
+        <div class="flex-between">
+          <div>
+            <p class="stat-label">Upcoming Events</p>
+            <h2 class="stat-value">5</h2>
+          </div>
+          <div class="icon-circle">
+            <svg style="color: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+          </div>
+        </div>
+        <p class="stat-change text-primary">Next: Christmas Party</p>
+      </div>
+    </div>
+
+    <div class="grid-calendar-layout">
+      <div class="card">
+        <div class="calendar-header">
+          <h2 class="calendar-title">December 2025</h2>
+          <div style="display: flex; gap: 5px;">
+            <button style="border: none; background: #f3f4f6; padding: 5px; border-radius: 4px; cursor: pointer;">
+              <svg style="width: 20px; height: 20px; color: #4b5563;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button style="border: none; background: #f3f4f6; padding: 5px; border-radius: 4px; cursor: pointer;">
+              <svg style="width: 20px; height: 20px; color: #4b5563;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="calendar-grid">
+          <div class="day-name">Sun</div>
+          <div class="day-name">Mon</div>
+          <div class="day-name">Tue</div>
+          <div class="day-name">Wed</div>
+          <div class="day-name">Thu</div>
+          <div class="day-name">Fri</div>
+          <div class="day-name">Sat</div>
+
+          <div class="day-cell" style="background: transparent; cursor: default;"></div>
+          <div class="day-cell">1</div>
+          <div class="day-cell">2</div>
+          <div class="day-cell">3</div>
+          <div class="day-cell">4</div>
+          <div class="day-cell has-event">5</div>
+          <div class="day-cell">6</div>
+          <div class="day-cell">7</div>
+          <div class="day-cell">8</div>
+          <div class="day-cell">9</div>
+          <div class="day-cell">10</div>
+          <div class="day-cell">11</div>
+          <div class="day-cell">12</div>
+          <div class="day-cell">13</div>
+          <div class="day-cell">14</div>
+          <div class="day-cell">15</div>
+          <div class="day-cell">16</div>
+          <div class="day-cell">17</div>
+          <div class="day-cell">18</div>
+          <div class="day-cell">19</div>
+          <div class="day-cell has-event">20</div>
+          <div class="day-cell">21</div>
+          <div class="day-cell">22</div>
+          <div class="day-cell active has-event">23</div>
+          <div class="day-cell">24</div>
+          <div class="day-cell has-event">25</div>
+          <div class="day-cell has-event">26</div>
+          <div class="day-cell">27</div>
+          <div class="day-cell">28</div>
+          <div class="day-cell">29</div>
+          <div class="day-cell">30</div>
+          <div class="day-cell">31</div>
+        </div>
+      </div>
+      
+      <div class="card">
+        <h2 style="font-size: 18px; font-weight: bold; margin-bottom: 20px;">Event Details</h2>
+        <div class="event-box">
+          <div class="event-header">
+            <div class="event-icon-box">
+              <svg style="color: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+            </div>
+            <div>
+              <div class="event-title">Christmas Party</div>
+              <div class="event-meta">
+                <svg style="width: 14px; height: 14px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                December 23, 2025
+              </div>
+              <div class="event-meta">
+                <svg style="width: 14px; height: 14px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                6:00 PM - 10:00 PM
+              </div>
+            </div>
+          </div>
+          <div class="event-desc">
+            Join us for our annual Barangay-Wide Christmas celebration! Expect food packs, raffle prizes, parlor games for kids, and a live band performance.
+          </div>
+        </div>
+        <label for="event-toggle" class="add-event-btn" id="add-event-btn">Add Event</label>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-bottom: 20px;">Upcoming Activities</h2>
+      
+      <details open>
+        <summary>
+          <div>
+            <h3>Barangay Community Meeting</h3>
+            <p class="stat-label" style="margin-top: 5px;">December 5, 2025 • 8:00 AM - 12:00 PM</p>
+          </div>
+          <svg style="color: #9ca3af;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="accordion-content">
+          Barangay BJ1 will be holding a community meeting on December 1, 2025, at 1:00 PM at the Barangay Gym to discuss the various activities and events planned for the month of December. This meeting aims to provide important updates, ensure smooth coordination, and encourage community engagement in the barangay’s upcoming programs. Attendance for citizens is optional, but everyone is highly encouraged to be present so they can stay informed and participate in the discussions. On the other hand, attendance is strictly mandatory for all Barangay officials, as their involvement is essential in planning, organizing, and implementing the scheduled activities. The barangay urges all attendees to be punctual and actively take part in the meeting to help promote unity and successful community events.
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <div>
+            <h3>Clean-up Drive</h3>
+            <p class="stat-label" style="margin-top: 5px;">December 12, 2025 • 7:00 AM - 10:00 AM</p>
+          </div>
+          <svg style="color: #9ca3af;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="accordion-content">
+          Barangay BJ1 will conduct a community Clean-Up Drive on December 5, 2025, from 6:00 AM to 4:00 PM. This activity aims to promote cleanliness, environmental responsibility, and community cooperation within the barangay. All adult residents are required to participate, as their involvement is essential to ensure the success of the event and to maintain a clean and healthy environment for everyone. Participants will be provided with snacks and drinks throughout the activity to help keep them energized during the cleanup. The barangay encourages everyone to wear comfortable clothing and bring basic cleaning tools if available. Below is the map of the designated route that will be cleaned:
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <div>
+            <h3>Christmas Party</h3>
+            <p class="stat-label" style="margin-top: 5px;">December 23, 2025 • 6:00 PM - 10:00 PM</p>
+          </div>
+          <svg style="color: #9ca3af;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="accordion-content">
+          Barangay BJ1 will be organizing a Feeding Program on December 20, 2025, at 1:00 PM to support the health and nutrition of underweight children within the community. This initiative aims to provide nutritious meals, promote proper dietary habits, and help improve the overall well-being of participating children. All children identified as underweight are warmly invited to join the program. Parents and guardians are encouraged to accompany their children to ensure proper guidance and participation. The barangay hopes that this activity will contribute to better health outcomes and raise awareness about the importance of nutrition in child development.
+        </div>
+      </details>
+    </div>
+
+
+    <h2 class="section-header">Barangay Officials & Leadership</h2>
+
+    <h3 style="margin-bottom: 20px; color: #6b7280; font-size: 14px; text-transform: uppercase;">Sangguniang Barangay</h3>
+    <div class="grid-4" style="margin-bottom: 30px;">
+      <div class="profile-card">
+        <div class="profile-avatar">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="profile-role">Barangay Captain</div>
+        <div class="profile-name">Roberto “Bert” Almasan</div>
+        <div class="profile-meta">
+          <div class="meta-row"><svg style="width:12px; height:12px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg> 0917-852-4412</div>
+          <div class="meta-row"><svg style="width:12px; height:12px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg> bert.almasan@brgy.gov</div>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">Kagawad (Education)</div>
+        <div class="profile-name">Clarissa M. Pineda</div>
+        <div class="profile-meta">
+          <div class="meta-row">0956-441-9981</div>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">Kagawad (Peace & Order)</div>
+        <div class="profile-name">Jerome B. Catapang</div>
+        <div class="profile-meta">
+          <div class="meta-row">0935-771-2144</div>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">Kagawad (Health)</div>
+        <div class="profile-name">Maria Jessa L. Canta</div>
+        <div class="profile-meta">
+          <div class="meta-row">0970-224-7651</div>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">Kagawad (Sports)</div>
+        <div class="profile-name">Daniel R. Villarin</div>
+        <div class="profile-meta">
+          <div class="meta-row">0908-711-9543</div>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">Kagawad (Livelihood)</div>
+        <div class="profile-name">Noemi C. Delos Santos</div>
+        <div class="profile-meta">
+          <div class="meta-row">0918-234-9098</div>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">Kagawad (Infra)</div>
+        <div class="profile-name">Arturo M. Lim</div>
+        <div class="profile-meta">
+          <div class="meta-row">0919-399-4321</div>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">Kagawad (Environment)</div>
+        <div class="profile-name">Lovely Mae T. Fajardo</div>
+        <div class="profile-meta">
+          <div class="meta-row">0931-770-8821</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-bottom: 20px; color: #6b7280; font-size: 14px; text-transform: uppercase;">Sangguniang Kabataan</h3>
+    <div class="grid-4" style="margin-bottom: 30px;">
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Chairperson</div>
+        <div class="profile-name">Joshua R. Feliciano</div>
+        <div class="profile-meta"><div class="meta-row">0955-211-5587</div></div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Kagawad</div>
+        <div class="profile-name">Chelsea Mae O. Ramirez</div>
+        <div class="profile-meta"><div class="meta-row">0936-991-2244</div></div>
+      </div>
+       <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Kagawad</div>
+        <div class="profile-name">Kenji A. Calinawan</div>
+        <div class="profile-meta"><div class="meta-row">0968-522-4101</div></div>
+      </div>
+       <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Kagawad</div>
+        <div class="profile-name">Rina Joy D. Moldez</div>
+        <div class="profile-meta"><div class="meta-row">0977-411-9202</div></div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Kagawad</div>
+        <div class="profile-name">Adrian C. Noche</div>
+        <div class="profile-meta"><div class="meta-row">0948-118-3371</div></div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Kagawad</div>
+        <div class="profile-name">Felice R. Bayot</div>
+        <div class="profile-meta"><div class="meta-row">0935-887-1201</div></div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Kagawad</div>
+        <div class="profile-name">Marco S. Panganiban</div>
+        <div class="profile-meta"><div class="meta-row">0921-554-8890</div></div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="profile-role">SK Kagawad</div>
+        <div class="profile-name">Bea T. Cruz</div>
+        <div class="profile-meta"><div class="meta-row">0909-332-1145</div></div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+      
+      <div>
+        <h3 style="margin-bottom: 20px; color: #6b7280; font-size: 14px; text-transform: uppercase;">Barangay Staff</h3>
+        <div style="display: flex; flex-direction: column; gap: 15px;">
+          <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px;">
+            <div class="profile-avatar" style="width: 50px; height: 50px; margin-bottom: 0; margin-right: 15px;"><svg style="width: 24px; height: 24px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Clarisse Ramos</div>
+              <div class="profile-role">Barangay Secretary</div>
+            </div>
+          </div>
+          <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px;">
+            <div class="profile-avatar" style="width: 50px; height: 50px; margin-bottom: 0; margin-right: 15px;"><svg style="width: 24px; height: 24px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Victor Sarmiento</div>
+              <div class="profile-role">Barangay Treasurer</div>
+            </div>
+          </div>
+          <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px;">
+            <div class="profile-avatar" style="width: 50px; height: 50px; margin-bottom: 0; margin-right: 15px;"><svg style="width: 24px; height: 24px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Roberto Dela Peña</div>
+              <div class="profile-role">Chief Tanod</div>
+            </div>
+          </div>
+          <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px;">
+            <div class="profile-avatar" style="width: 50px; height: 50px; margin-bottom: 0; margin-right: 15px;"><svg style="width: 24px; height: 24px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Elena G. Torres</div>
+              <div class="profile-role">Head BHW</div>
+            </div>
+          </div>
+           <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px;">
+            <div class="profile-avatar" style="width: 50px; height: 50px; margin-bottom: 0; margin-right: 15px;"><svg style="width: 24px; height: 24px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Miguel A. Santos</div>
+              <div class="profile-role">Admin Clerk</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom: 20px; color: #6b7280; font-size: 14px; text-transform: uppercase;">Purok Leaders</h3>
+        <div style="display: flex; flex-direction: column; gap: 15px;">
+           <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px; justify-content: space-between;">
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Jenna Flores</div>
+              <div style="font-size: 12px; color: #6b7280;">0923-881-4512</div>
+            </div>
+            <div class="profile-role">Purok 1</div>
+          </div>
+           <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px; justify-content: space-between;">
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Arnold Ponce</div>
+              <div style="font-size: 12px; color: #6b7280;">0919-224-6611</div>
+            </div>
+            <div class="profile-role">Purok 2</div>
+          </div>
+           <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px; justify-content: space-between;">
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Liza Montenegro</div>
+              <div style="font-size: 12px; color: #6b7280;">0938-224-9910</div>
+            </div>
+            <div class="profile-role">Purok 3</div>
+          </div>
+           <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px; justify-content: space-between;">
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Lalaine Vergara</div>
+              <div style="font-size: 12px; color: #6b7280;">0921-432-5342</div>
+            </div>
+            <div class="profile-role">Purok 4</div>
+          </div>
+           <div class="profile-card" style="flex-direction: row; text-align: left; padding: 15px; justify-content: space-between;">
+            <div>
+              <div class="profile-name" style="font-size: 14px; margin-bottom: 2px;">Manuel Rivera</div>
+              <div style="font-size: 12px; color: #6b7280;">0933-984-1934</div>
+            </div>
+            <div class="profile-role">Purok 5</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3 class="footer-heading">About Us</h3>
+        <p style="font-size: 14px; line-height: 1.6; color: #d1d5db;">Barangay BJ1 serves the community with dedication and commitment to provide excellent public service and foster a safe, progressive environment.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul>
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="citizen-panel.html" class="footer-link">Citizen Panel</a></li>
+          <li><a href="statistics.html" class="footer-link">Statistics</a></li>
+          <li><a href="emergency.html" class="footer-link">Emergency Hotlines</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Services</h3>
+        <ul>
+          <li><a href="#" class="footer-link">Barangay Clearance</a></li>
+          <li><a href="#" class="footer-link">Business Permit</a></li>
+          <li><a href="#" class="footer-link">Health Services</a></li>
+          <li><a href="#" class="footer-link">Blotter / Complaint</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contact Us</h3>
+        <div class="gap-small" style="display: flex; flex-direction: column;">
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">Barangay Hall, Purok 1, BJ1 District</span>
+          </div>
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">brgy.bj1@butuan.gov.ph</span>
+          </div>
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">(63) 931 205 1124</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>Barangay Information System ©2025 · Created by GROUP 2 BJ1</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="add-event-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Add New Event</h3>
+        <label for="event-toggle" class="close-modal">&times;</label>
+      </div>
+      <div class="modal-body">
+        <div class="input-group">
+          <label>Event Title</label>
+          <input type="text" id="new-event-desc" placeholder="e.g., Assembly">
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label>Date</label>
+            <input type="date" id="new-event-date">
+          </div>
+          <div class="input-group">
+            <label>Time</label>
+            <input type="time" id="new-event-time">
+          </div>
+        </div>
+        <div class="input-group">
+          <label>Notes</label>
+          <textarea rows="3" placeholder="Details..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <label for="event-toggle" class="btn-cancel" id="cancel-event-btn">Cancel</label>
+        <label for="event-toggle" class="btn-save" id="save-event-btn">Save</label>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

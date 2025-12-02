@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transactions - Barangay BJ1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="transactions.css">
+  <link rel="shortcut icon" href="/icons/favicon.png" type="image/png">
+</head>
+<body>
+
+  <input type="checkbox" id="announcement-toggle" style="display: none;">
+  <input type="checkbox" id="mobile-menu-toggle" style="display: none;">
+
+  <header class="header flex-between">
+    <div class="flex-center gap-small">
+      <div class="icon-circle" style="background: rgba(255,255,255,0.2); color: white;">
+        <img src="/icons/brgy.svg" alt="Barangay Official Seal" style="height: 64px;">
+      </div>
+      <a href="index.html" class="brand">
+        <span>Barangay BJ1</span>
+        <span class="brand-subtitle">Information System</span>
+      </a>
+    </div>
+
+    <nav class="desktop-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Dashboard</a></li>
+        <li><a href="citizen-panel.html" class="nav-link">Citizen Panel</a></li>
+        <li><a href="statistics.html" class="nav-link">Statistics</a></li>
+        <li><a href="institutions.html" class="nav-link">Institutions</a></li>
+        <li><a href="transactions.html" class="nav-link active">Transactions</a></li>
+        <li><a href="emergency.html" class="nav-link ">Emergency</a></li>
+      </ul>
+    </nav>
+
+    <div class="flex-center gap-small">
+      <button class="icon-circle" style="background: transparent; color: white; border: none; cursor: pointer;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <label for="mobile-menu-toggle" class="mobile-menu-toggle-btn" style="color: white;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </label>
+    </div>
+
+    <div class="mobile-menu-content">
+      <a href="index.html" class="mobile-link">Dashboard</a>
+      <a href="citizen-panel.html" class="mobile-link">Citizen Panel</a>
+      <a href="statistics.html" class="mobile-link">Statistics</a>
+      <a href="institutions.html" class="mobile-link">Institutions</a>
+      <a href="transactions.html" class="mobile-link active">Transactions</a>
+      <a href="emergency.html" class="mobile-link ">Emergency</a>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+      <h1 style="font-size: 24px; font-weight: bold; margin: 0;">Transactions & Documents</h1>
+    </div>
+
+    <div class="grid-3">
+      <div class="stat-card">
+        <div class="stat-title">Pending Requests</div>
+        <div class="stat-value">23</div>
+        <div class="stat-note text-red">3 Overdue</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-title">Processed Today</div>
+        <div class="stat-value">12</div>
+        <div class="stat-note text-green">All on time</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-title">Total This Month</div>
+        <div class="stat-value">145</div>
+        <div class="stat-note text-primary">+10% vs last month</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Recent Requests</h2>
+        <a href="#new-transaction-modal" class="btn-new">
+          <span>+</span> New Request
+        </a>
+      </div>
+      <div class="table-responsive">
+        <table class="transaction-table">
+          <thead>
+            <tr>
+              <th>Request ID</th>
+              <th>Type</th>
+              <th>Requestor</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight: 500;">REQ-2025-001</td>
+              <td>Barangay Clearance</td>
+              <td>Roberto Gonzales</td>
+              <td>Dec 1, 2025</td>
+              <td><span class="status-badge status-pending">Pending</span></td>
+              <td>
+                <a href="#edit-transaction-modal" class="action-btn btn-edit" title="Edit">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path></svg>
+                </a>
+                <a href="#delete-transaction-modal" class="action-btn btn-delete" title="Remove">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 500;">REQ-2025-002</td>
+              <td>Business Permit</td>
+              <td>Maria Santos</td>
+              <td>Nov 28, 2025</td>
+              <td><span class="status-badge status-approved">Approved</span></td>
+              <td>
+                <a href="#edit-transaction-modal" class="action-btn btn-edit" title="Edit">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path></svg>
+                </a>
+                <a href="#delete-transaction-modal" class="action-btn btn-delete" title="Remove">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 500;">REQ-2025-003</td>
+              <td>Indigency</td>
+              <td>Juan Dela Cruz</td>
+              <td>Nov 28, 2025</td>
+              <td><span class="status-badge status-processing">Processing</span></td>
+              <td>
+                <a href="#edit-transaction-modal" class="action-btn btn-edit" title="Edit">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path></svg>
+                </a>
+                <a href="#delete-transaction-modal" class="action-btn btn-delete" title="Remove">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 500;">REQ-2025-004</td>
+              <td>Barangay Clearance</td>
+              <td>Ana Reyes</td>
+              <td>Nov 27, 2025</td>
+              <td><span class="status-badge status-approved">Approved</span></td>
+              <td>
+                <a href="#edit-transaction-modal" class="action-btn btn-edit" title="Edit">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path></svg>
+                </a>
+                <a href="#delete-transaction-modal" class="action-btn btn-delete" title="Remove">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3 class="footer-heading">About Us</h3>
+        <p style="font-size: 14px; line-height: 1.6; color: #d1d5db;">Barangay BJ1 serves the community with dedication and commitment to provide excellent public service and foster a safe, progressive environment.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul>
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="citizen-panel.html" class="footer-link">Citizen Panel</a></li>
+          <li><a href="statistics.html" class="footer-link">Statistics</a></li>
+          <li><a href="emergency.html" class="footer-link">Emergency Hotlines</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Services</h3>
+        <ul>
+          <li><a href="#" class="footer-link">Barangay Clearance</a></li>
+          <li><a href="#" class="footer-link">Business Permit</a></li>
+          <li><a href="#" class="footer-link">Health Services</a></li>
+          <li><a href="#" class="footer-link">Blotter / Complaint</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contact Us</h3>
+        <div class="gap-small" style="display: flex; flex-direction: column;">
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">Barangay Hall, Purok 1, BJ1 District</span>
+          </div>
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">brgy.bj1@butuan.gov.ph</span>
+          </div>
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">(63) 931 205 1124</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>Barangay Information System ©2025 · Created by GROUP 2 BJ1</p>
+    </div>
+  </footer>
+
+  <div id="new-transaction-modal" class="modal-window">
+    <a href="#" style="position:absolute; top:0; left:0; width:100%; height:100%; cursor:default;"></a>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-title">Create New Transaction</div>
+        <a href="#" class="close-modal">×</a>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-input" placeholder="e.g. Juan">
+            </div>
+          </div>
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-input" placeholder="e.g. Dela Cruz">
+            </div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">Date Requested</label>
+              <input type="date" class="form-input">
+            </div>
+          </div>
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">Status</label>
+              <select class="form-select">
+                <option value="pending">Pending</option>
+                <option value="processing">Processing</option>
+                <option value="approved">Approved</option>
+                <option value="rejected">Rejected</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Transaction Type</label>
+          <select class="form-select">
+            <option value="">Select Type...</option>
+            <option value="clearance">Barangay Clearance</option>
+            <option value="permit">Business Permit</option>
+            <option value="indigency">Certificate of Indigency</option>
+            <option value="residency">Certificate of Residency</option>
+            <option value="complaint">Filing of Complaint (Blotter)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Purpose / Notes</label>
+          <textarea class="form-textarea" rows="3" placeholder="Enter details or reason for request..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-cancel">Cancel</a>
+        <a href="#" class="btn-save">Create Transaction</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="edit-transaction-modal" class="modal-window">
+    <a href="#" style="position:absolute; top:0; left:0; width:100%; height:100%; cursor:default;"></a>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-title">Edit Transaction</div>
+        <a href="#" class="close-modal">×</a>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-input" value="Roberto">
+            </div>
+          </div>
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-input" value="Gonzales">
+            </div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">Date Requested</label>
+              <input type="date" class="form-input" value="2025-12-01">
+            </div>
+          </div>
+          <div class="form-col">
+            <div class="form-group">
+              <label class="form-label">Status</label>
+              <select class="form-select">
+                <option value="pending" selected>Pending</option>
+                <option value="processing">Processing</option>
+                <option value="approved">Approved</option>
+                <option value="rejected">Rejected</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Transaction Type</label>
+          <select class="form-select">
+            <option value="clearance" selected>Barangay Clearance</option>
+            <option value="permit">Business Permit</option>
+            <option value="indigency">Certificate of Indigency</option>
+            <option value="residency">Certificate of Residency</option>
+            <option value="complaint">Filing of Complaint (Blotter)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Purpose / Notes</label>
+          <textarea class="form-textarea" rows="3">Employment Requirement</textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-cancel">Cancel</a>
+        <a href="#" class="btn-save">Save Changes</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="delete-transaction-modal" class="modal-window">
+    <a href="#" style="position:absolute; top:0; left:0; width:100%; height:100%; cursor:default;"></a>
+    <div class="modal-content" style="max-width: 400px;">
+      <div class="modal-header">
+        <div class="modal-title text-red">Remove Transaction</div>
+        <a href="#" class="close-modal">×</a>
+      </div>
+      <div class="modal-body">
+        <p style="margin:0; color:#374151;">Are you sure you want to remove this transaction record? This action cannot be undone.</p>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-cancel">Cancel</a>
+        <a href="#" class="btn-save btn-danger">Confirm Remove</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

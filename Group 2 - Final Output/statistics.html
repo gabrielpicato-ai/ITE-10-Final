@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistics - Barangay BJ1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="statistics.css">
+  <link rel="shortcut icon" href="/icons/favicon.png" type="image/png">
+</head>
+<body>
+
+  <input type="checkbox" id="announcement-toggle" style="display: none;">
+  <input type="checkbox" id="mobile-menu-toggle" style="display: none;">
+
+  <header class="header flex-between">
+    <div class="flex-center gap-small">
+      <div class="icon-circle" style="background: rgba(255,255,255,0.2); color: white;">
+        <img src="/icons/brgy.svg" alt="Barangay Official Seal" style="height: 64px;">
+      </div>
+      <a href="index.html" class="brand">
+        <span>Barangay BJ1</span>
+        <span class="brand-subtitle">Information System</span>
+      </a>
+    </div>
+
+    <nav class="desktop-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Dashboard</a></li>
+        <li><a href="citizen-panel.html" class="nav-link">Citizen Panel</a></li>
+        <li><a href="statistics.html" class="nav-link active">Statistics</a></li>
+        <li><a href="institutions.html" class="nav-link">Institutions</a></li>
+        <li><a href="transactions.html" class="nav-link">Transactions</a></li>
+        <li><a href="emergency.html" class="nav-link ">Emergency</a></li>
+      </ul>
+    </nav>
+
+    <div class="flex-center gap-small">
+      <button class="icon-circle" style="background: transparent; color: white; border: none; cursor: pointer;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <label for="mobile-menu-toggle" class="mobile-menu-toggle-btn" style="color: white;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </label>
+    </div>
+
+    <div class="mobile-menu-content">
+      <a href="index.html" class="mobile-link">Dashboard</a>
+      <a href="citizen-panel.html" class="mobile-link">Citizen Panel</a>
+      <a href="statistics.html" class="mobile-link active">Statistics</a>
+      <a href="institutions.html" class="mobile-link">Institutions</a>
+      <a href="transactions.html" class="mobile-link">Transactions</a>
+      <a href="emergency.html" class="mobile-link ">Emergency</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Barangay Statistics</h1>
+
+    <h2 class="section-title">Core Demographics</h2>
+    <div class="grid-2">
+      <div class="card">
+        <div class="chart-title">Population Overview</div>
+        <div style="display: flex; gap: 20px; align-items: flex-start;">
+          <!-- Pie Chart -->
+          <div class="pie-container" style="flex: 1;">
+            <div class="pie-circle">
+              <div class="pie-hole">
+                <span style="font-size: 11px; color: #999;">TOTAL</span>
+                <span style="font-size: 20px; font-weight: bold;">2,568</span>
+              </div>
+            </div>
+            <div class="legend">
+              <div class="legend-item"><div class="dot" style="background: var(--primary-color);"></div> Male (52%)</div>
+              <div class="legend-item"><div class="dot" style="background: var(--secondary-color);"></div> Female (48%)</div>
+            </div>
+          </div>
+          <!-- Age Breakdown -->
+          <div class="bar-chart-container" style="flex: 1;">
+            <div style="font-size: 12px; font-weight: bold; margin-bottom: 5px;">Age Groups</div>
+            <div class="bar-row">
+              <span class="bar-label" style="width: 40px;">0-17</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 28%"></div></div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label" style="width: 40px;">18-35</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 35%"></div></div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label" style="width: 40px;">36-60</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 29%"></div></div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label" style="width: 40px;">61+</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 8%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="grid-2" style="gap: 20px; grid-template-columns: 1fr 1fr;">
+          <div>
+            <div class="chart-title">Civil Status</div>
+            <div class="bar-chart-container">
+              <div class="bar-row">
+                <span class="bar-label">Single</span>
+                <div class="bar-track"><div class="bar-fill blue" style="width: 45%"></div><span class="bar-value">45%</span></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Married</span>
+                <div class="bar-track"><div class="bar-fill blue" style="width: 42%"></div><span class="bar-value">42%</span></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Widowed</span>
+                <div class="bar-track"><div class="bar-fill blue" style="width: 8%"></div><span class="bar-value">8%</span></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Separated</span>
+                <div class="bar-track"><div class="bar-fill blue" style="width: 5%"></div><span class="bar-value">5%</span></div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="chart-title">Religion</div>
+            <div class="bar-chart-container">
+              <div class="bar-row">
+                <span class="bar-label">Catholic</span>
+                <div class="bar-track"><div class="bar-fill purple" style="width: 85%"></div><span class="bar-value">85%</span></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Christian</span>
+                <div class="bar-track"><div class="bar-fill purple" style="width: 10%"></div><span class="bar-value">10%</span></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Islam</span>
+                <div class="bar-track"><div class="bar-fill purple" style="width: 3%"></div><span class="bar-value">3%</span></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">INC</span>
+                <div class="bar-track"><div class="bar-fill purple" style="width: 2%"></div><span class="bar-value">2%</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top: 20px;">
+      <div class="card">
+        <div class="chart-title">Voter Registration</div>
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
+          <span style="font-size: 13px; color: #666;">Registered</span>
+          <span style="font-weight: bold;">1,850</span>
+        </div>
+        <div class="bar-track" style="height: 10px; margin-bottom: 20px;"><div class="bar-fill green" style="width: 72%"></div></div>
+        
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
+          <span style="font-size: 13px; color: #666;">Unregistered (Eligible)</span>
+          <span style="font-weight: bold;">205</span>
+        </div>
+        <div class="bar-track" style="height: 10px;"><div class="bar-fill" style="width: 28%; background: #e5e7eb;"></div></div>
+      </div>
+
+      <div class="card" style="display: flex; flex-direction: column; justify-content: center; gap: 15px;">
+        <div class="chart-title">Beneficiaries</div>
+        <div class="stat-box" style="display: flex; align-items: center; justify-content: space-between; text-align: left;">
+          <div>
+            <span class="stat-number" style="color: #ca8a04;">145</span>
+            <span class="stat-desc">4Ps Households</span>
+          </div>
+          <div style="background: #fef9c3; padding: 8px; border-radius: 50%; color: #ca8a04;">★</div>
+        </div>
+        <div class="stat-box" style="display: flex; align-items: center; justify-content: space-between; text-align: left;">
+          <div>
+            <span class="stat-number" style="color: #6b7280;">89</span>
+            <span class="stat-desc">Indigent (Non-4Ps)</span>
+          </div>
+          <div style="background: #f3f4f6; padding: 8px; border-radius: 50%; color: #6b7280;">●</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="chart-title">Employment</div>
+        <div class="bar-chart-container">
+           <div class="bar-row">
+            <span class="bar-label">Employed</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 62%"></div><span class="bar-value">62%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Unemployed</span>
+            <div class="bar-track"><div class="bar-fill yellow" style="width: 24%"></div><span class="bar-value">24%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Students</span>
+            <div class="bar-track"><div class="bar-fill blue" style="width: 14%"></div><span class="bar-value">14%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Population by Sitio/Street</h2>
+    <div class="card table-container">
+      <table class="census-table">
+        <thead>
+          <tr>
+            <th>Sitio Name</th>
+            <th>Total Pop.</th>
+            <th>Male</th>
+            <th>Female</th>
+            <th>Seniors</th>
+            <th>PWDs</th>
+            <th>Voters</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maligaya</td>
+            <td>450</td>
+            <td>230</td>
+            <td>220</td>
+            <td>45</td>
+            <td>8</td>
+            <td>320</td>
+          </tr>
+          <tr>
+            <td>Bagong Bukal</td>
+            <td>380</td>
+            <td>195</td>
+            <td>185</td>
+            <td>32</td>
+            <td>5</td>
+            <td>290</td>
+          </tr>
+          <tr>
+            <td>Makahiya</td>
+            <td>275</td>
+            <td>140</td>
+            <td>135</td>
+            <td>28</td>
+            <td>4</td>
+            <td>210</td>
+          </tr>
+          <tr>
+            <td>Talipapa</td>
+            <td>510</td>
+            <td>260</td>
+            <td>250</td>
+            <td>55</td>
+            <td>12</td>
+            <td>405</td>
+          </tr>
+          <tr>
+            <td>San Roque Heights</td>
+            <td>320</td>
+            <td>165</td>
+            <td>155</td>
+            <td>18</td>
+            <td>6</td>
+            <td>200</td>
+          </tr>
+          <tr>
+            <td>Kawayanon</td>
+            <td>190</td>
+            <td>100</td>
+            <td>90</td>
+            <td>22</td>
+            <td>3</td>
+            <td>145</td>
+          </tr>
+          <tr>
+            <td>Tinikaran</td>
+            <td>150</td>
+            <td>80</td>
+            <td>70</td>
+            <td>15</td>
+            <td>2</td>
+            <td>110</td>
+          </tr>
+           <tr>
+            <td>Sto. Niño</td>
+            <td>293</td>
+            <td>150</td>
+            <td>143</td>
+            <td>30</td>
+            <td>5</td>
+            <td>170</td>
+          </tr>
+          <tr class="total-row">
+            <td>TOTAL</td>
+            <td>2,568</td>
+            <td>1,320</td>
+            <td>1,248</td>
+            <td>245</td>
+            <td>45</td>
+            <td>1,850</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">Health Profile</h2>
+    
+    <div class="card" style="margin-bottom: 20px;">
+      <div class="chart-title">Health Risk Groups</div>
+      <div class="risk-grid">
+        <div class="risk-card">
+          <svg class="risk-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          <span class="risk-val">24</span>
+          <span class="risk-label">Pregnant</span>
+        </div>
+        <div class="risk-card">
+          <svg class="risk-icon" style="color: #f59e0b;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span class="risk-val">4</span>
+          <span class="risk-label">Adolescent Preg.</span>
+        </div>
+        <div class="risk-card">
+          <svg class="risk-icon" style="color: #10b981;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span class="risk-val">35</span>
+          <span class="risk-label">Infants (0-12m)</span>
+        </div>
+        <div class="risk-card">
+          <svg class="risk-icon" style="color: #3b82f6;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          <span class="risk-val">128</span>
+          <span class="risk-label">Children (1-5y)</span>
+        </div>
+        <div class="risk-card">
+          <svg class="risk-icon" style="color: #6366f1;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+          <span class="risk-val">45</span>
+          <span class="risk-label">PWDs</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      
+      <div class="card">
+        <div class="chart-title">Blood Type Distribution</div>
+        <div class="bar-chart-container">
+          <div class="bar-row">
+            <span class="bar-label" style="width:30px">O+</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 45%; background: #ef4444;"></div><span class="bar-value">45%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:30px">A+</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 25%; background: #ef4444;"></div><span class="bar-value">25%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:30px">B+</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 20%; background: #ef4444;"></div><span class="bar-value">20%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:30px">AB+</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 5%; background: #ef4444;"></div><span class="bar-value">5%</span></div>
+          </div>
+           <div class="bar-row">
+            <span class="bar-label" style="width:30px">O-</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 5%; background: #ef4444;"></div><span class="bar-value">5%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="chart-title">Top 5 Medical Cases</div>
+        <div class="bar-chart-container">
+          <div class="bar-row">
+            <span class="bar-label">Hypertension</span>
+            <div class="bar-track"><div class="bar-fill yellow" style="width: 80%"></div><span class="bar-value">156</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Diabetes</span>
+            <div class="bar-track"><div class="bar-fill yellow" style="width: 60%"></div><span class="bar-value">89</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Asthma</span>
+            <div class="bar-track"><div class="bar-fill yellow" style="width: 40%"></div><span class="bar-value">45</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Tuberculosis</span>
+            <div class="bar-track"><div class="bar-fill yellow" style="width: 15%"></div><span class="bar-value">12</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Arthritis</span>
+            <div class="bar-track"><div class="bar-fill yellow" style="width: 10%"></div><span class="bar-value">8</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="chart-title">PhilHealth Membership</div>
+        <div class="bar-chart-container">
+          <div class="bar-row">
+            <span class="bar-label" style="width:100px">Formal (Private)</span>
+            <div class="bar-track"><div class="bar-fill green" style="width: 40%"></div><span class="bar-value">40%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:100px">Formal (Gov)</span>
+            <div class="bar-track"><div class="bar-fill green" style="width: 15%"></div><span class="bar-value">15%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:100px">Informal Economy</span>
+            <div class="bar-track"><div class="bar-fill green" style="width: 25%"></div><span class="bar-value">25%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:100px">NHTS/Indigent</span>
+            <div class="bar-track"><div class="bar-fill green" style="width: 10%"></div><span class="bar-value">10%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:100px">Senior Citizen</span>
+            <div class="bar-track"><div class="bar-fill green" style="width: 8%"></div><span class="bar-value">8%</span></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label" style="width:100px">Unknown/None</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 2%; background: #9ca3af"></div><span class="bar-value">2%</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3 class="footer-heading">About Us</h3>
+        <p style="font-size: 14px; line-height: 1.6; color: #d1d5db;">Barangay BJ1 serves the community with dedication and commitment to provide excellent public service and foster a safe, progressive environment.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul>
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="citizen-panel.html" class="footer-link">Citizen Panel</a></li>
+          <li><a href="statistics.html" class="footer-link">Statistics</a></li>
+          <li><a href="emergency.html" class="footer-link">Emergency Hotlines</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Services</h3>
+        <ul>
+          <li><a href="#" class="footer-link">Barangay Clearance</a></li>
+          <li><a href="#" class="footer-link">Business Permit</a></li>
+          <li><a href="#" class="footer-link">Health Services</a></li>
+          <li><a href="#" class="footer-link">Blotter / Complaint</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contact Us</h3>
+        <div class="gap-small" style="display: flex; flex-direction: column;">
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">Barangay Hall, Purok 1, BJ1 District</span>
+          </div>
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">brgy.bj1@butuan.gov.ph</span>
+          </div>
+          <div class="flex-center" style="justify-content: flex-start; gap: 10px;">
+            <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span style="font-size: 14px; color: #d1d5db;">(63) 931 205 1124</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>Barangay Information System ©2025 · Created by GROUP 2 BJ1</p>
+    </div>
+  </footer>
+</body>
+</html>
